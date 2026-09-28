@@ -61,7 +61,7 @@ Real-time video communication application exploring WebRTC and Socket.IO.
 ### 🛡️ Rozer That
 Full-stack platform for defence aspirants featuring study resources, quizzes, current affairs and personalized dashboards.
 
-**React · Node.js · Express · SQLite · JWT**
+**React · Node.js · Express · MongoDB · JWT**
 
 ### ⚙️ DevForge
 A full-stack development project focused on building and experimenting with modern web application architecture.
