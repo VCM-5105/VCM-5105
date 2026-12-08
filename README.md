@@ -1,8 +1,8 @@
 # Hey, I'm Vipul 
 
-### Full-Stack Developer | Backend-Focused Engineer
+### Full-Stack Developer | Exploring  AI/ML
 
-I build **full-stack web applications, backend APIs, and real-time systems** with a focus on practical problem solving and building things that actually work.
+I build **full-stack web applications, backend APIs, Multi-agent Trip planner real-time systems** with a focus on practical problem solving and building things that actually work.
 
 I enjoy working across the stack — from **database design and backend architecture to APIs, frontend interfaces, debugging, and deployment.**
 
@@ -48,15 +48,10 @@ I want to understand **where AI actually solves a problem** and how to build the
 
 ##  What I've Built
 
-### 🎬 Movie-Inventory
-Full-stack movie discovery platform with external API integration, authentication and database-backed features.
+### Multi Agent Trip Planner 
+Plans a trip with given constraints, budget and parameters.
 
-**React · Node.js · Express · MongoDB**
-
-### 💬 Video-Chat
-Real-time video communication application exploring WebRTC and Socket.IO.
-
-**React · Node.js · Socket.IO · WebRTC**
+**LangChain . LLM . Fast API . MCP . Safety and Gaurdrails . Tavily . React(Frontend)**
 
 ### 🛡️ Rozer That
 Full-stack platform for defence aspirants featuring study resources, quizzes, current affairs and personalized dashboards.
